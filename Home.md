@@ -2,7 +2,7 @@ Its just a .bashrc files contents which can be used on any linux distro running 
 
 u just have to be on your home folder.
 
-**cd ~**
+cd ~
 
 then type in (make sure u have leafpad installed or use any other text editor. nano can also be used).
 
