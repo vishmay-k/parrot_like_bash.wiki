@@ -8,6 +8,6 @@ then type in (make sure u have leafpad installed or use any other text editor. n
 
 **sudo leafpad .bashrc**
 
-and then clear the contents of the file and paste the contents of that bashlook.txt file (from **raw** tab) into your .bashrc file.
+and then clear the contents of the file and paste the contents of that .bashrc file (from **raw** tab) into your .bashrc file.
 
 and save file and exit the terminal and reopen.
