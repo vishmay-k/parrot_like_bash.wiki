@@ -1,13 +1,13 @@
 Its just a .bashrc files contents which can be used on any linux distro running bash terminal.
 
-u just have to be on your home folder.
+U just have to be on your home folder.
 
 cd ~
 
-then type in (make sure u have leafpad installed or use any other text editor. nano can also be used).
+Then type in (make sure u have leafpad installed or use any other text editor. nano can also be used).
 
-**sudo leafpad .bashrc**
+sudo leafpad .bashrc
 
-and then clear the contents of the file and paste the contents of that .bashrc file (from **raw** tab) into your .bashrc file.
+And then copy paste the contents of this .bashrc file into your .bashrc file.
 
-and save file and exit the terminal and reopen.
+And save file and exit the terminal and reopen.
